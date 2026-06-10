@@ -1,4 +1,4 @@
-# Informe de Práctica: Contenerización de Frontend React con Docker
+﻿# Informe de Práctica: Contenerización de Frontend React con Docker
 
 ---
 
@@ -364,43 +364,43 @@ docker compose up --build -d
 
 ### Entidad `User.kt` — Modelo JPA en Visual Studio Code
 
-![User.kt - Entidad JPA en Kotlin](https://raw.githubusercontent.com/carojas1/semana9-tendencias_tecnologicas/assets/screenshots/vsc_userkt.png)
+![User.kt - Entidad JPA en Kotlin](https://raw.githubusercontent.com/carojas1/semana9_tendenciastecnologicas/assets/screenshots/vsc_userkt.png)
 
 ---
 
 ### `UserController.kt` — Controlador REST en Visual Studio Code
 
-![UserController.kt - controlador REST con endpoint GET /users](https://raw.githubusercontent.com/carojas1/semana9-tendencias_tecnologicas/assets/screenshots/vsc_controller.png)
+![UserController.kt - controlador REST con endpoint GET /users](https://raw.githubusercontent.com/carojas1/semana9_tendenciastecnologicas/assets/screenshots/vsc_controller.png)
 
 ---
 
 ### `Dockerfile` Backend — Multi-Stage Build en Visual Studio Code
 
-![Dockerfile del backend Spring Boot - multi-stage build](https://raw.githubusercontent.com/carojas1/semana9-tendencias_tecnologicas/assets/screenshots/vsc_dockerfile_backend.png)
+![Dockerfile del backend Spring Boot - multi-stage build](https://raw.githubusercontent.com/carojas1/semana9_tendenciastecnologicas/assets/screenshots/vsc_dockerfile_backend.png)
 
 ---
 
 ### `App.jsx` — Componente React en Visual Studio Code
 
-![App.jsx - componente React con fetch y tabla de usuarios](https://raw.githubusercontent.com/carojas1/semana9-tendencias_tecnologicas/assets/screenshots/vsc_appjsx.png)
+![App.jsx - componente React con fetch y tabla de usuarios](https://raw.githubusercontent.com/carojas1/semana9_tendenciastecnologicas/assets/screenshots/vsc_appjsx.png)
 
 ---
 
 ### `Dockerfile` Frontend — Multi-Stage Build en Visual Studio Code
 
-![Dockerfile del frontend React - node builder + nginx alpine](https://raw.githubusercontent.com/carojas1/semana9-tendencias_tecnologicas/assets/screenshots/vsc_dockerfile_frontend.png)
+![Dockerfile del frontend React - node builder + nginx alpine](https://raw.githubusercontent.com/carojas1/semana9_tendenciastecnologicas/assets/screenshots/vsc_dockerfile_frontend.png)
 
 ---
 
 ### `nginx.conf` — Proxy Inverso en Visual Studio Code
 
-![nginx.conf con proxy inverso hacia backend_app:8081](https://raw.githubusercontent.com/carojas1/semana9-tendencias_tecnologicas/assets/screenshots/vsc_nginx.png)
+![nginx.conf con proxy inverso hacia backend_app:8081](https://raw.githubusercontent.com/carojas1/semana9_tendenciastecnologicas/assets/screenshots/vsc_nginx.png)
 
 ---
 
 ### `docker-compose.yml` — Orquestación de los 4 Servicios en Visual Studio Code
 
-![docker-compose.yml con los 4 servicios orquestados](https://raw.githubusercontent.com/carojas1/semana9-tendencias_tecnologicas/assets/screenshots/vsc_dockercompose.png)
+![docker-compose.yml con los 4 servicios orquestados](https://raw.githubusercontent.com/carojas1/semana9_tendenciastecnologicas/assets/screenshots/vsc_dockercompose.png)
 
 ---
 
@@ -408,7 +408,7 @@ docker compose up --build -d
 
 Los cuatro contenedores están corriendo: `frontend_app` en puerto 3000, `backend_app` en 8081, `pgadmin` en 8090 y `postgres_db` en 5432 con estado `healthy`.
 
-![docker ps mostrando los 4 contenedores activos](https://raw.githubusercontent.com/carojas1/semana9-tendencias_tecnologicas/assets/screenshots/04_docker_ps.png)
+![docker ps mostrando los 4 contenedores activos](https://raw.githubusercontent.com/carojas1/semana9_tendenciastecnologicas/assets/screenshots/04_docker_ps.png)
 
 ---
 
@@ -416,7 +416,7 @@ Los cuatro contenedores están corriendo: `frontend_app` en puerto 3000, `backen
 
 El endpoint del backend retorna el array JSON con todos los usuarios registrados en PostgreSQL.
 
-![Respuesta JSON del endpoint GET /users](https://raw.githubusercontent.com/carojas1/semana9-tendencias_tecnologicas/assets/screenshots/02_api_json.png)
+![Respuesta JSON del endpoint GET /users](https://raw.githubusercontent.com/carojas1/semana9_tendenciastecnologicas/assets/screenshots/02_api_json.png)
 
 ---
 
@@ -424,7 +424,7 @@ El endpoint del backend retorna el array JSON con todos los usuarios registrados
 
 El contenedor `frontend_app` sirve la aplicación React en el puerto 3000. La tabla muestra correctamente los usuarios obtenidos desde la API a través del proxy nginx.
 
-![Frontend React con tabla de usuarios funcionando en Docker](https://raw.githubusercontent.com/carojas1/semana9-tendencias_tecnologicas/assets/screenshots/01_frontend_completo.png)
+![Frontend React con tabla de usuarios funcionando en Docker](https://raw.githubusercontent.com/carojas1/semana9_tendenciastecnologicas/assets/screenshots/01_frontend_completo.png)
 
 ---
 
